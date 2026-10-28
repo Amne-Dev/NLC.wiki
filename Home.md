@@ -6,23 +6,23 @@ Welcome to the project wiki. This file provides a centralized, human-readable ov
 New Launcher is an open-source Minecraft Java launcher for Windows and Linux. It keeps installation and launch workflows simple while adding profiles, modpacks, mods, skins, wallpapers, addons, and optional integrations.
 
 ## Quick links (hosted)
-- Website: https://amne-dev.github.io/New-launcher/
-- Changelog: https://amne-dev.github.io/New-launcher/changelog.html
-- Privacy Policy: https://amne-dev.github.io/New-launcher/privacy.html
-- Terms: https://amne-dev.github.io/New-launcher/terms.html
-- FAQ: https://amne-dev.github.io/New-launcher/faq.html
-- Getting Started: https://amne-dev.github.io/New-launcher/getting-started.html
-- Download & Verification: https://amne-dev.github.io/New-launcher/download.html
-- Support: https://amne-dev.github.io/New-launcher/support.html
-- Contributing: https://amne-dev.github.io/New-launcher/contributing.html
-- Security: https://amne-dev.github.io/New-launcher/security.html
-- Credits: https://amne-dev.github.io/New-launcher/credits.html
-- Roadmap: https://amne-dev.github.io/New-launcher/roadmap.html
-- Gallery: https://amne-dev.github.io/New-launcher/gallery.html
-- Wiki (site): https://amne-dev.github.io/New-launcher/wiki.html
+- Website: https://amne-dev.github.io/NLC/
+- Changelog: https://amne-dev.github.io/NLC/changelog.html
+- Privacy Policy: https://amne-dev.github.io/NLC/privacy.html
+- Terms: https://amne-dev.github.io/NLC/terms.html
+- FAQ: https://amne-dev.github.io/NLC/faq.html
+- Getting Started: https://amne-dev.github.io/NLC/getting-started.html
+- Download & Verification: https://amne-dev.github.io/NLC/download.html
+- Support: https://amne-dev.github.io/NLC/support.html
+- Contributing: https://amne-dev.github.io/NLC/contributing.html
+- Security: https://amne-dev.github.io/NLC/security.html
+- Credits: https://amne-dev.github.io/NLC/credits.html
+- Roadmap: https://amne-dev.github.io/NLC/roadmap.html
+- Gallery: https://amne-dev.github.io/NLC/gallery.html
+- Wiki (site): https://amne-dev.github.io/NLC/wiki.html
 
 ## Getting Started
-1. Download the latest release from GitHub: https://github.com/Amne-Dev/New-launcher/releases/latest
+1. Download the latest release from GitHub: https://github.com/Amne-Dev/NLC/releases/latest
 2. On Windows, run `NLCSetup.exe` and launch New Launcher from the Start Menu.
 3. On Linux, download the AppImage, make it executable, and launch it:
     ```bash
@@ -31,7 +31,7 @@ New Launcher is an open-source Minecraft Java launcher for Windows and Linux. It
     ```
 4. Create a profile, choose an installation, and launch Minecraft.
 
-The hosted [Getting Started](https://amne-dev.github.io/New-launcher/getting-started.html) page includes the short version of this guide. The [Download & Verification](https://amne-dev.github.io/New-launcher/download.html) page contains release download information.
+The hosted [Getting Started](https://amne-dev.github.io/NLC/getting-started.html) page includes the short version of this guide. The [Download & Verification](https://amne-dev.github.io/NLC/download.html) page contains release download information.
 
 ## User Guide
 
@@ -158,16 +158,16 @@ This is a custom implementation allowing offline users to see their own skins wi
 The launcher does not collect, transmit, or aggregate user data. See `web/privacy.html` for details.
 
 ## Troubleshooting / FAQ
-See the hosted [FAQ](https://amne-dev.github.io/New-launcher/faq.html) and [Support](https://amne-dev.github.io/New-launcher/support.html) pages for common issues. Include your operating system, launcher version, reproduction steps, and relevant logs when opening an issue on GitHub: https://github.com/Amne-Dev/New-launcher/issues
+See the hosted [FAQ](https://amne-dev.github.io/NLC/faq.html) and [Support](https://amne-dev.github.io/NLC/support.html) pages for common issues. Include your operating system, launcher version, reproduction steps, and relevant logs when opening an issue on GitHub: https://github.com/Amne-Dev/NLC/issues
 
 ## Contributing
-Please read the hosted [Contributing](https://amne-dev.github.io/New-launcher/contributing.html) page for build and pull request guidance. Basic steps:
+Please read the hosted [Contributing](https://amne-dev.github.io/NLC/contributing.html) page for build and pull request guidance. Basic steps:
 1. Fork the repo
 2. Create a feature branch
 3. Open a pull request with a clear description
 
 ## Security
-Do not disclose security-sensitive details in a public issue. Follow the [Security Policy](https://amne-dev.github.io/New-launcher/security.html) for reporting guidance.
+Do not disclose security-sensitive details in a public issue. Follow the [Security Policy](https://amne-dev.github.io/NLC/security.html) for reporting guidance.
 
 ## Credits
 See `CREDITS.md` for contributors and third-party libraries.
